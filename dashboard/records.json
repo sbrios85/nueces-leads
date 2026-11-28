@@ -1,39 +1,13 @@
 {
-  "fetched_at": "2026-11-28T00:01:28.955020+00:00",
+  "fetched_at": "2026-11-28T22:30:10.762537+00:00",
   "source": "Nueces County Clerk + NCAD",
   "date_range": {
-    "start": "2026-10-28",
-    "end": "2026-11-27"
+    "start": "2026-10-29",
+    "end": "2026-11-28"
   },
   "total": 3,
   "with_address": 0,
   "records": [
-    {
-      "doc_num": "2026040733",
-      "doc_type": "JUDGMENT",
-      "filed": "2026-11-20",
-      "cat": "JUD",
-      "cat_label": "Judgment",
-      "owner": "PLANET HOME LENDING LLC",
-      "grantee": "GONZALES VERONICA T",
-      "amount": null,
-      "legal": "CAUSE NO 2024DCV 2440 G",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026040733",
-      "flags": [
-        "Judgment lien",
-        "LLC / corp owner",
-        "New this week"
-      ],
-      "score": 65
-    },
     {
       "doc_num": "2026040826",
       "doc_type": "JUDGMENT",
@@ -58,6 +32,31 @@
         "New this week"
       ],
       "score": 55
+    },
+    {
+      "doc_num": "2026040733",
+      "doc_type": "JUDGMENT",
+      "filed": "2026-11-20",
+      "cat": "JUD",
+      "cat_label": "Judgment",
+      "owner": "PLANET HOME LENDING LLC",
+      "grantee": "GONZALES VERONICA T",
+      "amount": null,
+      "legal": "CAUSE NO 2024DCV 2440 G",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "TX",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026040733",
+      "flags": [
+        "Judgment lien",
+        "LLC / corp owner"
+      ],
+      "score": 50
     },
     {
       "doc_num": "2026038652",
