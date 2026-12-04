@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-03T18:03:13.229588+00:00",
+  "fetched_at": "2026-12-04T23:07:04.755140+00:00",
   "source": "Nueces County Clerk + NCAD",
   "date_range": {
-    "start": "2026-11-03",
-    "end": "2026-12-03"
+    "start": "2026-11-04",
+    "end": "2026-12-04"
   },
-  "total": 3,
+  "total": 2,
   "with_address": 0,
   "records": [
     {
@@ -52,30 +52,6 @@
       "mail_state": "",
       "mail_zip": "",
       "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026040826",
-      "flags": [
-        "Judgment lien"
-      ],
-      "score": 40
-    },
-    {
-      "doc_num": "2026038652",
-      "doc_type": "JUDGMENT",
-      "filed": "2026-11-03",
-      "cat": "JUD",
-      "cat_label": "Judgment",
-      "owner": "JIMENEZ ROBERT",
-      "grantee": "FREEDOM MORTGAGE CORPORATION",
-      "amount": null,
-      "legal": "CAUSE NO 2026DCV 0400 G (Lot 1, Block 26)",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026038652",
       "flags": [
         "Judgment lien"
       ],
