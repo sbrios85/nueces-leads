@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-06T22:46:10.609623+00:00",
+  "fetched_at": "2026-12-08T04:56:54.420097+00:00",
   "source": "Nueces County Clerk + NCAD",
   "date_range": {
-    "start": "2026-11-06",
-    "end": "2026-12-06"
+    "start": "2026-11-08",
+    "end": "2026-12-08"
   },
   "total": 2,
   "with_address": 0,
@@ -15,9 +15,9 @@
       "cat": "JUD",
       "cat_label": "Judgment",
       "owner": "PLANET HOME LENDING LLC",
-      "grantee": "GONZALES VERONICA T",
+      "grantee": "GONZALES VERONICA T +4 , and 4 more",
       "amount": null,
-      "legal": "CAUSE NO 2024DCV 2440 G",
+      "legal": "CAUSE NO 2024DCV 2440 G +1 , and 1 more",
       "prop_address": "",
       "prop_city": "",
       "prop_state": "TX",
@@ -40,7 +40,7 @@
       "cat": "JUD",
       "cat_label": "Judgment",
       "owner": "ESTATE OF GILBERTO URESTI",
-      "grantee": "URESTI AARON RENE",
+      "grantee": "URESTI AARON RENE +4 , and 4 more",
       "amount": null,
       "legal": "CAUSE NO 24 3288",
       "prop_address": "",
