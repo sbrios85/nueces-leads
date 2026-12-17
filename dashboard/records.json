@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-16T23:01:44.736296+00:00",
+  "fetched_at": "2026-12-17T20:28:23.630990+00:00",
   "source": "Nueces County Clerk + NCAD",
   "date_range": {
-    "start": "2026-11-16",
-    "end": "2026-12-16"
+    "start": "2026-11-17",
+    "end": "2026-12-17"
   },
   "total": 4,
   "with_address": 0,
@@ -34,31 +34,6 @@
       "score": 55
     },
     {
-      "doc_num": "2026042513",
-      "doc_type": "JUDGMENT",
-      "filed": "2026-12-09",
-      "cat": "JUD",
-      "cat_label": "Judgment",
-      "owner": "ESTATE OF JACINTO A ALVAREZ +1 , and 1 more",
-      "grantee": "ALVAREZ ERNESTO +10 , and 10 more",
-      "amount": null,
-      "legal": "CAUSE NO PRO6100",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026042513",
-      "flags": [
-        "Judgment lien",
-        "New this week"
-      ],
-      "score": 55
-    },
-    {
       "doc_num": "2026040733",
       "doc_type": "JUDGMENT",
       "filed": "2026-11-20",
@@ -82,6 +57,30 @@
         "LLC / corp owner"
       ],
       "score": 50
+    },
+    {
+      "doc_num": "2026042513",
+      "doc_type": "JUDGMENT",
+      "filed": "2026-12-09",
+      "cat": "JUD",
+      "cat_label": "Judgment",
+      "owner": "ESTATE OF JACINTO A ALVAREZ +1 , and 1 more",
+      "grantee": "ALVAREZ ERNESTO +10 , and 10 more",
+      "amount": null,
+      "legal": "CAUSE NO PRO6100",
+      "prop_address": "",
+      "prop_city": "",
+      "prop_state": "TX",
+      "prop_zip": "",
+      "mail_address": "",
+      "mail_city": "",
+      "mail_state": "",
+      "mail_zip": "",
+      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026042513",
+      "flags": [
+        "Judgment lien"
+      ],
+      "score": 40
     },
     {
       "doc_num": "2026040826",
