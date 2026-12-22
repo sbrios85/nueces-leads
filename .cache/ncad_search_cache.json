@@ -30,7 +30,7 @@
   },
   "ccln_addr::14721 WHITECAP BLVD": {
     "miss": true,
-    "miss_reason": "no_results"
+    "miss_reason": "no_corroboration"
   },
   "ccln_addr::14721 WHITECAP BLVD 328": {
     "miss": true,
@@ -2913,6 +2913,7 @@
       "site_zip": "78415"
     },
     "EAT PIZZA DOWNTOWN LLC": null,
+    "EC BROWNING LTD": null,
     "ECHAVARRIA JAMES": {
       "appraised_value": 454914.0,
       "mail_addr": "326 PALOMA STREET CORPUS CHRISTI",
