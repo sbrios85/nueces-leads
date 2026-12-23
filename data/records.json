@@ -1,110 +1,11 @@
 {
-  "fetched_at": "2026-12-22T21:21:13.803096+00:00",
+  "fetched_at": "2026-12-23T21:13:17.550966+00:00",
   "source": "Nueces County Clerk + NCAD",
   "date_range": {
-    "start": "2026-11-22",
-    "end": "2026-12-22"
+    "start": "2026-11-23",
+    "end": "2026-12-23"
   },
-  "total": 4,
+  "total": 0,
   "with_address": 0,
-  "records": [
-    {
-      "doc_num": "2026043871",
-      "doc_type": "JUDGMENT",
-      "filed": "2026-12-21",
-      "cat": "JUD",
-      "cat_label": "Judgment",
-      "owner": "EC BROWNING LTD",
-      "grantee": "100 SOUTH PADRE ISLAND PROPERTY OWNERS ASSOCIATION",
-      "amount": null,
-      "legal": "CAUSE NO 2025DCV 0640 C +1 , and 1 more (Lot 3,4)",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026043871",
-      "flags": [
-        "Judgment lien",
-        "LLC / corp owner",
-        "New this week"
-      ],
-      "score": 65
-    },
-    {
-      "doc_num": "2026043151",
-      "doc_type": "JUDGMENT",
-      "filed": "2026-12-14",
-      "cat": "JUD",
-      "cat_label": "Judgment",
-      "owner": "KIRFMAN ANDREW S",
-      "grantee": "FREEDOM MORTGAGE CORPORATION",
-      "amount": null,
-      "legal": "CAUSE NO 2026DCV4012A +1 , and 1 more (Lot 7, Block 2)",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026043151",
-      "flags": [
-        "Judgment lien"
-      ],
-      "score": 40
-    },
-    {
-      "doc_num": "2026042513",
-      "doc_type": "JUDGMENT",
-      "filed": "2026-12-09",
-      "cat": "JUD",
-      "cat_label": "Judgment",
-      "owner": "ESTATE OF JACINTO A ALVAREZ +1 , and 1 more",
-      "grantee": "ALVAREZ ERNESTO +10 , and 10 more",
-      "amount": null,
-      "legal": "CAUSE NO PRO6100",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026042513",
-      "flags": [
-        "Judgment lien"
-      ],
-      "score": 40
-    },
-    {
-      "doc_num": "2026040826",
-      "doc_type": "JUDGMENT",
-      "filed": "2026-11-23",
-      "cat": "JUD",
-      "cat_label": "Judgment",
-      "owner": "ESTATE OF GILBERTO URESTI",
-      "grantee": "URESTI AARON RENE +4 , and 4 more",
-      "amount": null,
-      "legal": "CAUSE NO 24 3288",
-      "prop_address": "",
-      "prop_city": "",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "",
-      "mail_city": "",
-      "mail_state": "",
-      "mail_zip": "",
-      "clerk_url": "https://nueces.tx.publicsearch.us/results?department=RP&searchValue=2026040826",
-      "flags": [
-        "Judgment lien"
-      ],
-      "score": 40
-    }
-  ]
+  "records": []
 }
