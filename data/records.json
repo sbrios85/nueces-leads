@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-30T23:49:57.755014+00:00",
+  "fetched_at": "2026-12-31T21:50:15.018317+00:00",
   "source": "Nueces County Clerk + NCAD",
   "date_range": {
-    "start": "2026-11-30",
-    "end": "2026-12-30"
+    "start": "2026-12-01",
+    "end": "2026-12-31"
   },
   "total": 0,
   "with_address": 0,
